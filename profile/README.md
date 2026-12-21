@@ -14,7 +14,9 @@ once a written acceptance standard passes.
 - **Quantum Agent Bench**: open benchmark tasks for AI agents doing quantum
   hardware engineering.
 
-Our other benches, task sets for paid pilots, and work in progress are private.
+Private repos hold our other benches (Quantum Agent Bench v2, Architecture Bench
+for chip verification), real-device data from quantum cloud runs that grounds
+the tasks, task sets for paid pilots, and work in progress.
 
 ## Contact
 
